@@ -1,0 +1,24 @@
+name: Makefile CI
+
+on:
+  push:
+    tags: ['*']
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container: buildpack-deps:bookworm
+
+    steps:
+      - uses: actions/checkout@v4
+
+      # Construit le paquet
+      - name: Build binary and Debian package
+        run: dpkg --build kindlegen/
+
+      # Publie le paquet dans une Release GitHub
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        if: github.ref_type == 'tag'
+        with:
+          files: ./*.deb

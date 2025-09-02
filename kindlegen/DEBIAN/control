@@ -1,0 +1,10 @@
+Package: kindlegen
+Version: 2.9-2-12
+License: unknown
+Architecture: amd64
+Maintainer: Julien Boulnois <jboulnois@gmail.com>
+Depends: libc6
+Section: immateriel
+Priority: optional
+Homepage: https://github.com/immateriel/kindlegen
+Description: no description given
