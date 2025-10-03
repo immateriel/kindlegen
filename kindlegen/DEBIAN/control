@@ -1,9 +1,9 @@
 Package: kindlegen
-Version: 2.9-2-12
+Version: 2.9-3-12
 License: unknown
 Architecture: amd64
 Maintainer: Julien Boulnois <jboulnois@gmail.com>
-Depends: libc6
+Depends: fakechroot,fakeroot
 Section: immateriel
 Priority: optional
 Homepage: https://github.com/immateriel/kindlegen
